@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Mock Canvas SCORM player</title>
+<style>body{margin:0;font:14px Arial}#bar{padding:6px 10px;background:#222;color:#fff}iframe{width:100%;height:calc(100vh - 34px);border:0}</style></head>
+<body>
+<div id="bar">Mock LMS. status=<b id="st">-</b> score=<b id="sc">-</b> location=<b id="loc">-</b> suspend bytes=<b id="sz">0</b> finished=<b id="fin">no</b></div>
+<iframe id="sco" title="Course"></iframe>
+<script>
+/* Simulates the SCORM 1.2 API a Canvas player exposes to the course iframe. Data survives relaunch via sessionStorage. */
+document.getElementById("sco").src = (new URLSearchParams(location.search).get("src") || "../courseware") + "/index.html";
+var cmi = JSON.parse(sessionStorage.getItem("mock-cmi") || "{}"), calls = [];
+window.API = {
+  LMSInitialize: function(){ calls.push("init"); return "true"; },
+  LMSFinish: function(){ calls.push("finish"); document.getElementById("fin").textContent = "yes"; persist(); return "true"; },
+  LMSGetValue: function(k){ return cmi[k] || ""; },
+  LMSSetValue: function(k,v){ calls.push(k); cmi[k] = String(v); show(); return "true"; },
+  LMSCommit: function(){ calls.push("commit"); persist(); return "true"; },
+  LMSGetLastError: function(){ return "0"; }, LMSGetErrorString: function(){ return ""; }, LMSGetDiagnostic: function(){ return ""; }
+};
+function persist(){ sessionStorage.setItem("mock-cmi", JSON.stringify(cmi)); }
+function show(){
+  document.getElementById("st").textContent = cmi["cmi.core.lesson_status"] || "-";
+  document.getElementById("sc").textContent = cmi["cmi.core.score.raw"] || "-";
+  document.getElementById("loc").textContent = cmi["cmi.core.lesson_location"] || "-";
+  document.getElementById("sz").textContent = (cmi["cmi.suspend_data"] || "").length;
+}
+show();
+</script>
+</body>
+</html>

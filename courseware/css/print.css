@@ -1,0 +1,8 @@
+/* Printable reference view: content only, no app chrome. */
+@media print{
+  .no-print,.memo,.band,.meter,.tl-bar,.quest-card,.preview-note,.side,.side-toggle,.pager,.stepper,.toast,.actions,.skip{display:none!important}
+  body{background:#fff;font-size:11pt}
+  .shell{display:block;padding:0}
+  .panel{border:0;padding:0}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt}
+}

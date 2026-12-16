@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission: AI Ready</title>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/print.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to lesson content</a>
+<header>
+<div class="band">
+  <div class="band-in">
+    <div class="brand">
+      <img src="assets/images/logo.svg" alt="">
+      <div class="brand-txt">
+        <span class="brand-name">Mission: AI Ready</span>
+        <span class="brand-sub">Faculty AI Literacy · Module 1: Foundations of Artificial Intelligence</span>
+      </div>
+    </div>
+    <div class="hud">
+      <div class="xp" id="xp"></div>
+      <button class="btn ghost small" id="open-glossary" type="button">Glossary</button>
+      <button class="btn ghost small" id="open-help" type="button">Help</button>
+    </div>
+  </div>
+</div>
+<div class="meter"><div class="meter-in">
+  <label for="bar" class="sr">Module progress</label>
+  <progress id="bar" max="100" value="0"></progress>
+  <span id="bar-text"></span>
+</div></div>
+<div class="preview-note" id="preview-note" hidden>Preview mode: progress is saved in this browser only. Nothing is sent to an LMS.</div>
+</header>
+
+<div class="shell">
+  <div>
+    <button class="btn ghost side-toggle" id="side-toggle" type="button" aria-expanded="false" aria-controls="side">Course contents</button>
+    <nav class="side" id="side" aria-label="Course contents"><div id="nav"></div></nav>
+  </div>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<dialog id="glossary" aria-labelledby="glossary-h">
+  <div class="dlg-head"><h2 id="glossary-h">Glossary</h2><button class="btn small" type="button" data-close>Close</button></div>
+  <div class="dlg-body" id="glossary-body"></div>
+</dialog>
+
+<dialog id="help" aria-labelledby="help-h">
+  <div class="dlg-head"><h2 id="help-h">How Mission: AI Ready works</h2><button class="btn small" type="button" data-close>Close</button></div>
+  <div class="dlg-body">
+    <h3 style="margin-top:.8rem">Moving around</h3>
+    <p>Use Next and Back at the bottom of each page, or jump to any page in Course contents. Your place is saved, so you can leave and return.</p>
+    <h3 style="margin-top:.8rem">XP and your grade</h3>
+    <p>XP, levels, and seals never affect your grade. Your course score comes from your best results: 10% for each of the five Mission Checks and 50% for the Module 1 Checkpoint. Passing is 80% overall with every mission cleared, and retakes are unlimited.</p>
+    <h3 style="margin-top:.8rem">Keyboard use</h3>
+    <p>Everything works with the keyboard. Use Tab and Shift+Tab to move, Enter or Space to activate, arrow keys within answer choices, and Escape to close this window.</p>
+    <h3 style="margin-top:.8rem">Privacy</h3>
+    <p>The course stores only your progress and scores. Reflection notes stay in your browser and are not sent to your LMS.</p>
+    <p><button class="btn ghost small" id="reset" type="button" hidden>Reset preview progress</button></p>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" hidden aria-hidden="true"></div>
+<div class="sr" id="live" role="status" aria-live="polite"></div>
+
+<script src="data/course.js"></script>
+<script src="data/lesson-1-1.js"></script>
+<script src="data/lesson-1-2.js"></script>
+<script src="data/lesson-1-3.js"></script>
+<script src="data/lesson-1-4.js"></script>
+<script src="data/lesson-1-5.js"></script>
+<script src="data/lesson-final.js"></script>
+<script src="data/history.js"></script>
+<script src="data/quests.js"></script>
+<script src="js/scorm-api.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/games.js"></script>
+<script src="js/assessment.js"></script>
+<script src="js/quests.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
