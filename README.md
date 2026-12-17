@@ -49,6 +49,13 @@ Run `python3 build.py`. It writes the manifest and checks for missing files, loc
 Run `python3 -m http.server 8800`, then open `http://localhost:8800/courseware/index.html`.
 `tests/harness.html` is a mock LMS player that shows the SCORM values a gradebook would receive.
 
+## License
+- **Course content** (lesson text, questions, game scenarios, documentation): [CC BY-NC-SA 4.0](LICENSE-BY-NC-SA-4.0.md). You may share and adapt it for non-commercial use if you credit **Lily Morningstar** and share your version under the same license.
+- **Source code** (JavaScript, CSS, build tools): [MIT](LICENSE).
+- **Third-party parts** keep their own terms: the bundled fonts (SIL Open Font License, see `courseware/assets/fonts/LICENSES.txt`), linked videos, and the external sites listed in the Toolkit.
+
+Suggested credit: *"Mission: AI Ready" by Lily Morningstar (lilmnstr.com), licensed under CC BY-NC-SA 4.0.*
+
 ## Notes
 - **Fiction:** story characters, documents, and sample outputs are fictional.
 - **Inspirations:** the AI history and Turing Test activities draw on the AI Examples collection, credited in the course.

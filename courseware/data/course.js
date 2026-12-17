@@ -3,7 +3,7 @@ window.COURSE = {
   title: "Mission: AI Ready",
   module: "Module 1: Foundations of Artificial Intelligence",
   program: "Faculty AI Literacy",
-  footer: "Mission: AI Ready | An open, gamified introduction to generative AI for educators. Created by Professor Lily Morningstar · lilmnstr.com",
+  footer: "Mission: AI Ready | An open, gamified introduction to generative AI for educators. Created by Professor Lily Morningstar · lilmnstr.com · Content licensed CC BY-NC-SA 4.0; code MIT.",
   reviewCopy: false, /* build.py sets this to true in the review ZIP so every lesson is open */
 
   scoring: {
