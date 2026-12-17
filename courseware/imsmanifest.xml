@@ -42,6 +42,7 @@
       <file href="js/quests.js"/>
       <file href="js/scorm-api.js"/>
       <file href="js/ui.js"/>
+      <file href="manifest.webmanifest"/>
     </resource>
   </resources>
 </manifest>

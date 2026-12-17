@@ -281,7 +281,7 @@
 
     { id: "debrief", stage: "debrief", title: "Debrief: from the landscape to leadership", blocks: [
       { t: "status" },
-      { t: "memo", from: "Dr. Who", role: "Department Chair (fictional)", initials: "DW", html: "The Senate voted to start a small, faculty-led pilot. You gave them evidence, you were honest about what we don't know, and nobody felt threatened. That's leadership. Thank you, Fellow." },
+      { t: "memo", from: "Dr. Who", role: "Department Chair (fictional)", initials: "DW", html: "The Senate voted to start a small, faculty-led pilot. You gave them evidence, you were honest about what we don't know, and nobody felt threatened. That's leadership. Thank you, Champion." },
       { t: "callout", tone: "gold", html: "<p><strong>Lesson takeaway:</strong> sustainable institutional progress depends on connecting workforce and educational developments to an institution's mission, building faculty capacity, and guiding change with evidence, empathy, and adaptability.</p>" }
     ] },
 

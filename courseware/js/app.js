@@ -268,7 +268,7 @@
     Progress.restore();
     $("preview-note").hidden = live && !COURSE.reviewCopy;
     if (COURSE.reviewCopy) $("preview-note").textContent = live ? "Review copy: all lessons are open. Scores still report to the LMS." : "Review copy: all lessons are open. Progress is saved in this browser only.";
-    else if (!live) $("preview-note").textContent = "Preview mode: all lessons are open, and progress is saved in this browser only. Nothing is sent to an LMS.";
+    else if (!live) $("preview-note").textContent = "Free web edition: every lesson is open. Your progress saves in this browser only, and nothing is sent anywhere.";
     $("side-toggle").onclick = function () {
       var open = $("side").classList.toggle("open");
       this.setAttribute("aria-expanded", String(open));

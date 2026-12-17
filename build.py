@@ -57,7 +57,7 @@ def check(files):
         if p.suffix in {".html", ".js", ".css"}:
             text = p.read_text(encoding="utf-8")
             # Public edition: no institution- or grant-specific names may ship.
-            if re.search(r"NEXUS|\bCSN\b|Southern Nevada|Fellowship|Faculty Fellow", text, re.I):
+            if re.search(r"NEXUS|\bCSN\b|Nevada|Fellows?\b|Fellowship|Coyotes?\b|Strengthening Institutions", text, re.I):
                 problems.append(f"institution-specific wording in {p.name}")
             if re.search(r"localhost|127\.0\.0\.1", text):
                 problems.append(f"localhost path in {p.name}")

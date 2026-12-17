@@ -6,7 +6,7 @@ Checked boxes were verified in a mock SCORM player and browser, not in Canvas.
 - [x] All six Lesson 1.1 outcomes appear as written
 - [x] AI terminology, with "Super Intelligence" only where the federal term is explained (build check)
 - [ ] Review "What's new in 2026" each term; its figures are dated
-- [ ] Instructor reviewed text, questions, and story (see CONTENT-CHANGE-LOG.md)
+- [ ] Instructor reviewed text, questions, and story
 - [ ] Video previewed by instructor
 - [ ] References checked against primary records
 
